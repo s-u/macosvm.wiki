@@ -21,7 +21,7 @@ Starting with `macosvm` version 0.1-2 you can use `--ephemeral` flag which autom
 
 ### Linux
 
-The main purpose of `macosvm` is to run macOS VMs, but the Virtualization framework supports both macOS and Linux and thus `macosvm` has some rudimentary support for booting Linux images. You can specify the kernel, initrd (both must be uncompressed!) and kernel command parameters. For example, the following configuration can be used to run Debian VM images from [debian-vm-aarch64](https://github.com/danielrfry/debian-vm-aarch64) (after de-compressing `gzip -dc initrd.img-5.10.70 > initrd`):
+The main purpose of `macosvm` is to run macOS VMs, but the Virtualization framework supports both macOS and Linux and thus `macosvm` has some rudimentary support for booting Linux images. You can specify the kernel, initrd (both must be uncompressed!) and kernel command parameters. For example, the following configuration can be used to run Debian VM images from [debian-vm-build](https://github.com/danielrfry/debian-vm-build) (after de-compressing `gzip -dc initrd.img-5.10.70 > initrd`):
 
 ```
 {"os":"linux",
